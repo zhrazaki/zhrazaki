@@ -52,6 +52,7 @@ exploring **Medical AI** and **Bioinformatics**.
 
 | Project | Description | Tech |
 |---|---|---|
+| [DNA Mutation Classifier](https://github.com/zhrazaki/dna-mutation-classifier) | Leakage-aware ClinVar pathogenicity benchmark — RF / 1D-CNN / Transformer on raw ±100 bp sequence, chromosome-held-out evaluation, in-silico mutagenesis | PyTorch |
 | [Blood Cell Classification](https://github.com/zhrazaki/artificial-intelligence/tree/main/ai-blood-cell-classification) | MLP vs CNN on blood-cell microscopy images — error analysis, feature maps, occlusion sensitivity | PyTorch |
 | [Decision Trees from Scratch](https://github.com/zhrazaki/artificial-intelligence/tree/main/ai-decision-tree-classification) | Entropy / information-gain tree implemented from first principles, compared with sklearn models on four tasks | Python · scikit-learn |
 | [Q-Learning · MountainCar](https://github.com/zhrazaki/artificial-intelligence/tree/main/ai-qlearning-mountain-car) | Tabular Q-learning with state discretization, ε-strategy and granularity experiments | gymnasium · numpy |
